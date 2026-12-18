@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nigel Nunes · Links</title>
-<meta name="description" content="Nigel Nunes · Empresário, CEO, mentor e investidor. Acesse Smartcon, Contemplados SP, HOST, NBA Club e o NBA Growth Experience.">
+<meta name="description" content="Nigel Nunes · Empresário, mentor e investidor. Acesse Smartcon, HOST, NBA Club e o NBA Growth Experience.">
 <meta name="theme-color" content="#080A0D">
 <!-- Domínio oficial: troque SITE_URL em todas as linhas abaixo se o endereço mudar -->
 <link rel="canonical" href="https://www.nigelnunes.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Nigel Nunes">
-<meta property="og:title" content="Nigel Nunes · Empresário · CEO · Mentor · Investidor">
-<meta property="og:description" content="Acesse Smartcon, Contemplados SP, HOST, NBA Club e o NBA Growth Experience.">
+<meta property="og:title" content="Nigel Nunes · Empresário · Mentor · Investidor">
+<meta property="og:description" content="Acesse Smartcon, HOST, NBA Club e o NBA Growth Experience.">
 <meta property="og:url" content="https://www.nigelnunes.com.br/">
 <meta property="og:image" content="https://www.nigelnunes.com.br/img/og-nigel-nunes.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Nigel Nunes · Empresário · CEO · Mentor · Investidor">
+<meta property="og:image:alt" content="Nigel Nunes · Empresário · Mentor · Investidor">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.nigelnunes.com.br/img/og-nigel-nunes.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -214,12 +214,11 @@
   }
 
   /* ===== card com logos (Minhas empresas) ===== */
-  .bn-logos{position:absolute;right:0;top:0;bottom:0;width:50%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;
+  .bn-logos{position:absolute;right:0;top:0;bottom:0;width:50%;display:grid;grid-template-columns:1fr;grid-template-rows:repeat(3,1fr);
     border-left:1px solid var(--line)}
   .bn-logos span{display:flex;align-items:center;justify-content:center;padding:10px 14px;border-bottom:1px solid var(--line)}
-  .bn-logos span:nth-child(odd){border-right:1px solid var(--line)}
-  .bn-logos span:nth-child(n+3){border-bottom:none}
-  .bn-logos img{max-width:100%;max-height:38px;width:auto;height:auto;display:block;opacity:.92;transition:opacity .25s}
+  .bn-logos span:last-child{border-bottom:none}
+  .bn-logos img{max-width:78%;max-height:30px;width:auto;height:auto;display:block;opacity:.92;transition:opacity .25s}
   .bn:hover .bn-logos img{opacity:1}
   .has-logos .bn-txt{max-width:52%}
   @media (max-width:520px){ .bn-logos{width:48%} .bn-logos span{padding:8px} .bn-logos img{max-height:24px} .has-logos .bn-txt{max-width:54%} }
@@ -376,7 +375,7 @@
     <div class="top-txt fade">
       <h1 class="sr">Nigel Nunes</h1>
       <img class="top-logo" src="img/logo-nigel-nunes.png" alt="Nigel Nunes" width="1031" height="210">
-      <p class="top-lab">Empresário · CEO · Mentor · Investidor</p>
+      <p class="top-lab">Empresário · Mentor · Investidor</p>
       <div class="top-row">
         <nav class="social" id="redes" aria-label="Redes sociais"></nav>
         <a class="outline" id="whatsapp" href="#">Fale comigo</a>
@@ -568,7 +567,7 @@
     <span class="pg-name">Nigel Nunes</span>
   </div>
   <main class="pg-main">
-    <p class="bn-k">Empresário · CEO · Mentor · Investidor</p>
+    <p class="bn-k">Empresário · Mentor · Investidor</p>
     <h1 class="pg-title">Minhas empresas</h1>
     <div class="pg-gl"></div>
     <div class="list" id="empresas"></div>
@@ -605,7 +604,7 @@
       { kicker:"Assista no", titulo:"YouTube", linha:"@onigelnunes", icone:"youtube",
         foto:"img/foto-mentor.webp", fotoPos:"center 20%", url:"https://www.youtube.com/@onigelnunes" },
       { kicker:"Conheça", titulo:"Minhas<br>empresas", linha:"Ver empresas",
-        logos:["img/nba.png","img/host.png","img/smartcon.png","img/contemplados.png"], url:"#empresas" },
+        logos:["img/nba.png","img/host.png","img/smartcon.png"], url:"#empresas" },
     ],
 
     // Minhas empresas, na ordem em que aparecem
@@ -627,10 +626,6 @@
         logo:"img/smartcon.png", arte:"grade",
         desc:"Crédito estruturado para alavancagem patrimonial e financeira, capital de giro e aquisição de bens, veículos e imóveis.",
         url:"https://wa.me/5512997423859?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Nigel%20Nunes%20e%20quero%20saber%20mais%20sobre%20a%20Smartcon." },
-      { kicker:"Contemplados SP", titulo:"Crédito<br>imediato", linha:"Fale conosco",
-        logo:"img/contemplados.png", arte:"moldura",
-        desc:"Crédito em três formas: cartas de consórcio já contempladas, home equity e financiamento imobiliário.",
-        url:"https://wa.me/5512997813859?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Nigel%20Nunes%20e%20quero%20saber%20mais%20sobre%20a%20Contemplados%20SP." },
     ],
   };
 
